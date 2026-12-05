@@ -365,6 +365,7 @@ def ensure_artifacts():
         repo_id=dataset_repo,
         repo_type="dataset",
         local_dir=".",
+        ignore_patterns=["README.md", ".gitattributes"],
     )
 
 
