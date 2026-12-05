@@ -16,7 +16,7 @@ FinHybridRAG-BEIR is an end-to-end financial retrieval and citation-audited Retr
 | Runtime index artifacts (Hugging Face) | https://huggingface.co/datasets/theonlyeagle/finhybridrag-beir-artifacts |
 | Source code | https://github.com/StreamlinedTachyon/FinHybridRAG-BEIR |
 
-<!-- Add a "Video demonstration (YouTube)" row to the table above once the video is uploaded. -->
+| Video demonstration (YouTube) | https://youtu.be/2i972p0ww58 |
 
 ---
 
